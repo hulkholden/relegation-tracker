@@ -2,6 +2,8 @@
 
 An interactive web app comparing every 2026–27 Premier League club's cumulative points trajectory against the **historical point of no return** (1 point below the lowest cumulative total of any surviving team across the 31 completed 38-game Premier League seasons since 1995–96).
 
+Original idea and chart inspiration by [u/markiiitu on r/soccer](https://www.reddit.com/r/soccer/comments/1ybefyq/how_close_is_manchester_united_to_a_relegation_no/).
+
 ## Features
 
 - **All 20 Premier League clubs** selectable from the header dropdown or standings table.
@@ -32,4 +34,4 @@ bun run preview
 
 1. Push this repository to GitHub on branch `main`.
 2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
-3. The included workflow (`.github/workflows/update-and-deploy.yml`) will automatically refresh `src/data/season.json` on schedule (daily + Sat/Sun/Mon matchday nights), bundle `dist/` with Bun, and deploy to GitHub Pages.
+3. The included workflow (`.github/workflows/update-and-deploy.yml`) will automatically refresh `src/data/season.json` on schedule (18:30 UTC Sat/Sun and 22:30 UTC daily), commit only when results or fixtures change, bundle `dist/` with Bun, and deploy to GitHub Pages.

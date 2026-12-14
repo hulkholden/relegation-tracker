@@ -1092,15 +1092,33 @@ body {
 
 .footer-inner {
   display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 6px;
 }
 
 .footer-inner p {
   margin: 0;
 }
 
+.footer-credits {
+  color: var(--text-secondary);
+}
+
+.site-footer a {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: var(--border-strong);
+  transition: color 130ms ease, text-decoration-color 130ms ease;
+}
+
+.site-footer a:hover {
+  color: var(--club-primary);
+  text-decoration-color: var(--club-primary);
+}
+
 .footer-note {
-  color: #94a3b8;
+  color: var(--text-muted);
+  font-size: 0.76rem;
 }
