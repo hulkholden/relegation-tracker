@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premier League Relegation Point of No Return</title>
+    <meta
+      name="description"
+      content="Interactive Premier League relegation survival chart and match-by-match W/D/L predictor compared against the historical point of no return."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-badge" id="brand-badge" aria-hidden="true">PL</span>
+          <div class="brand-copy">
+            <span class="brand-kicker" id="season-kicker">Premier League 2026–27</span>
+            <span class="brand-sub" id="data-updated">Loading season data…</span>
+          </div>
+        </div>
+
+        <div class="team-selector-wrap">
+          <label for="team-select" class="selector-label">Club</label>
+          <select id="team-select" name="team" class="team-select">
+            <button>
+              <selectedcontent></selectedcontent>
+            </button>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-layout">
+      <section class="hero-block">
+        <div class="hero-top">
+          <h1 id="main-content" tabindex="-1" class="page-title">
+            How close is Manchester United to a relegation no team has ever escaped?
+          </h1>
+          <div class="hero-actions">
+            <button type="button" id="share-btn" class="btn btn-secondary">
+              Share scenario
+            </button>
+            <button type="button" id="clear-btn" class="btn btn-ghost">
+              Reset predictions
+            </button>
+          </div>
+        </div>
+
+        <div class="kpi-grid" id="kpi-grid" aria-label="Team survival summary">
+          <!-- Populated dynamically -->
+        </div>
+      </section>
+
+      <section class="card chart-card">
+        <div class="card-toolbar">
+          <div class="toolbar-group">
+            <span class="toolbar-label">Quick scenarios:</span>
+            <div class="preset-bar" role="group" aria-label="Prediction presets">
+              <button type="button" class="chip-btn" data-preset="min-survive">
+                Min to survive
+              </button>
+              <button type="button" class="chip-btn" data-preset="current-pace">
+                Current pace
+              </button>
+              <button type="button" class="chip-btn" data-preset="home-w-away-l">
+                Home W / Away L
+              </button>
+              <button type="button" class="chip-btn" data-preset="home-w-away-d">
+                Home W / Away D
+              </button>
+              <button type="button" class="chip-btn" data-preset="all-w">All W</button>
+              <button type="button" class="chip-btn" data-preset="all-d">All D</button>
+              <button type="button" class="chip-btn" data-preset="all-l">All L</button>
+            </div>
+          </div>
+          <p class="toolbar-hint">
+            Tip: Click any fixture pill (or W/D/L buttons below) to predict results.
+          </p>
+        </div>
+
+        <figure class="chart-figure">
+          <div class="chart-scroll">
+            <div id="chart-root" class="chart-root"></div>
+          </div>
+          <figcaption class="chart-caption" id="chart-caption">
+            Historical point of no return: for each matchweek (games played), the dashed line sits 1 point below the lowest cumulative total of any team that survived in the 31 completed 38-game Premier League seasons since 1995–96, so every team at or below it was relegated.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="card predictor-card">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="predictor-heading">Remaining Fixtures Predictor</h2>
+            <p class="section-subtitle" id="predictor-subtitle">
+              Pick Win (3 pts), Draw (1 pt), or Loss (0 pts) for each remaining fixture. Click a selected outcome again to clear it.
+            </p>
+          </div>
+          <div class="predictor-tally" id="predictor-tally"></div>
+        </div>
+
+        <div id="fixtures-grid" class="fixtures-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </section>
+
+      <section class="card table-card">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">All 20 Premier League Clubs vs. Point of No Return</h2>
+            <p class="section-subtitle">
+              Click any club row to inspect their cumulative trajectory and predict their remaining matches.
+            </p>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="standings-table">
+            <caption class="visually-hidden">
+              Current Premier League table with each club's margin above or below the historical point of no return
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" class="col-num">#</th>
+                <th scope="col">Club</th>
+                <th scope="col" class="col-num">P</th>
+                <th scope="col" class="col-num">W</th>
+                <th scope="col" class="col-num">D</th>
+                <th scope="col" class="col-num">L</th>
+                <th scope="col" class="col-num">GD</th>
+                <th scope="col" class="col-num">Pts</th>
+                <th scope="col" class="col-num">Margin vs line</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody id="standings-body">
+              <!-- Populated dynamically -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          Match results &amp; fixtures sourced from the public Premier League API (<span id="footer-updated">updated automatically</span>). Predictions are saved locally in your browser and can be shared via URL.
+        </p>
+        <p class="footer-note">
+          Bundled with Bun · Static site ready for GitHub Pages with scheduled data updates via GitHub Actions.
+        </p>
+      </div>
+    </footer>
+
+    <div id="chart-tooltip" class="chart-tooltip" hidden role="tooltip"></div>
+    <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

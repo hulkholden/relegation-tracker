@@ -1,0 +1,13 @@
+{
+  "name": "pl-relegation-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive Premier League relegation point-of-no-return tracker and match predictor",
+  "scripts": {
+    "dev": "bun run scripts/dev.ts",
+    "build": "bun run scripts/build.ts",
+    "preview": "bun run scripts/preview.ts",
+    "update-data": "bun run scripts/fetch-data.ts"
+  }
+}
