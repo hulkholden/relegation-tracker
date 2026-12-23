@@ -1,7 +1,7 @@
 {
   "season": "2026–27",
   "source": "Fantasy Premier League API",
-  "updatedAt": "2026-12-22T03:27:01.687Z",
+  "updatedAt": "2026-12-23T02:43:40.890Z",
   "historicalPointOfNoReturn": [
     {
       "mw": 8,
@@ -521,7 +521,7 @@
         {
           "fixtureId": 231,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-07T16:30:00Z",
           "opponentId": 14,
           "opponentShort": "LIV",
           "opponentName": "Liverpool",
@@ -537,7 +537,7 @@
         {
           "fixtureId": 247,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-11T20:00:00Z",
           "opponentId": 12,
           "opponentShort": "IPS",
           "opponentName": "Ipswich Town",
@@ -553,7 +553,7 @@
         {
           "fixtureId": 251,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-20T12:30:00Z",
           "opponentId": 10,
           "opponentShort": "FUL",
           "opponentName": "Fulham",
@@ -569,7 +569,7 @@
         {
           "fixtureId": 268,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-28T16:30:00Z",
           "opponentId": 16,
           "opponentShort": "MUN",
           "opponentName": "Man Utd",
@@ -1152,7 +1152,7 @@
         {
           "fixtureId": 235,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-07T14:00:00Z",
           "opponentId": 10,
           "opponentShort": "FUL",
           "opponentName": "Fulham",
@@ -1168,7 +1168,7 @@
         {
           "fixtureId": 250,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T20:15:00Z",
           "opponentId": 19,
           "opponentShort": "TOT",
           "opponentName": "Tottenham",
@@ -1184,7 +1184,7 @@
         {
           "fixtureId": 258,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-20T17:30:00Z",
           "opponentId": 17,
           "opponentShort": "NEW",
           "opponentName": "Newcastle",
@@ -1200,7 +1200,7 @@
         {
           "fixtureId": 266,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-27T12:30:00Z",
           "opponentId": 11,
           "opponentShort": "HUL",
           "opponentName": "Hull City",
@@ -1799,7 +1799,7 @@
         {
           "fixtureId": 248,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-09T20:15:00Z",
           "opponentId": 16,
           "opponentShort": "MUN",
           "opponentName": "Man Utd",
@@ -1815,7 +1815,7 @@
         {
           "fixtureId": 254,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-22T20:00:00Z",
           "opponentId": 19,
           "opponentShort": "TOT",
           "opponentName": "Tottenham",
@@ -2414,7 +2414,7 @@
         {
           "fixtureId": 231,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-07T16:30:00Z",
           "opponentId": 1,
           "opponentShort": "ARS",
           "opponentName": "Arsenal",
@@ -2430,7 +2430,7 @@
         {
           "fixtureId": 242,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T19:30:00Z",
           "opponentId": 7,
           "opponentShort": "COV",
           "opponentName": "Coventry City",
@@ -2446,7 +2446,7 @@
         {
           "fixtureId": 257,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-21T14:00:00Z",
           "opponentId": 11,
           "opponentShort": "HUL",
           "opponentName": "Hull City",
@@ -2462,7 +2462,7 @@
         {
           "fixtureId": 270,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-27T17:30:00Z",
           "opponentId": 19,
           "opponentShort": "TOT",
           "opponentName": "Tottenham",
@@ -3045,7 +3045,7 @@
         {
           "fixtureId": 237,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-05T20:00:00Z",
           "opponentId": 3,
           "opponentShort": "BOU",
           "opponentName": "Bournemouth",
@@ -3061,7 +3061,7 @@
         {
           "fixtureId": 244,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T19:30:00Z",
           "opponentId": 9,
           "opponentShort": "EVE",
           "opponentName": "Everton",
@@ -3093,7 +3093,7 @@
         {
           "fixtureId": 265,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-26T20:00:00Z",
           "opponentId": 10,
           "opponentShort": "FUL",
           "opponentName": "Fulham",
@@ -3692,7 +3692,7 @@
         {
           "fixtureId": 243,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-09T19:30:00Z",
           "opponentId": 8,
           "opponentShort": "CRY",
           "opponentName": "Crystal Palace",
@@ -4323,7 +4323,7 @@
         {
           "fixtureId": 241,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-09T19:30:00Z",
           "opponentId": 3,
           "opponentShort": "BOU",
           "opponentName": "Bournemouth",
@@ -4355,7 +4355,7 @@
         {
           "fixtureId": 261,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-28T14:00:00Z",
           "opponentId": 6,
           "opponentShort": "CHE",
           "opponentName": "Chelsea",
@@ -4938,7 +4938,7 @@
         {
           "fixtureId": 234,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-07T14:00:00Z",
           "opponentId": 9,
           "opponentShort": "EVE",
           "opponentName": "Everton",
@@ -4954,7 +4954,7 @@
         {
           "fixtureId": 249,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T19:30:00Z",
           "opponentId": 6,
           "opponentShort": "CHE",
           "opponentName": "Chelsea",
@@ -4970,7 +4970,7 @@
         {
           "fixtureId": 258,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-20T17:30:00Z",
           "opponentId": 15,
           "opponentShort": "MCI",
           "opponentName": "Man City",
@@ -5585,7 +5585,7 @@
         {
           "fixtureId": 246,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-09T19:30:00Z",
           "opponentId": 20,
           "opponentShort": "SUN",
           "opponentName": "Sunderland",
@@ -5601,7 +5601,7 @@
         {
           "fixtureId": 257,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-21T14:00:00Z",
           "opponentId": 14,
           "opponentShort": "LIV",
           "opponentName": "Liverpool",
@@ -5617,7 +5617,7 @@
         {
           "fixtureId": 266,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-27T12:30:00Z",
           "opponentId": 15,
           "opponentShort": "MCI",
           "opponentName": "Man City",
@@ -6200,7 +6200,7 @@
         {
           "fixtureId": 238,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-06T17:30:00Z",
           "opponentId": 16,
           "opponentShort": "MUN",
           "opponentName": "Man Utd",
@@ -6216,7 +6216,7 @@
         {
           "fixtureId": 249,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T19:30:00Z",
           "opponentId": 17,
           "opponentShort": "NEW",
           "opponentName": "Newcastle",
@@ -6248,7 +6248,7 @@
         {
           "fixtureId": 261,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-28T14:00:00Z",
           "opponentId": 2,
           "opponentShort": "AVL",
           "opponentName": "Aston Villa",
@@ -6831,7 +6831,7 @@
         {
           "fixtureId": 237,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-05T20:00:00Z",
           "opponentId": 13,
           "opponentShort": "LEE",
           "opponentName": "Leeds United",
@@ -6847,7 +6847,7 @@
         {
           "fixtureId": 241,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-09T19:30:00Z",
           "opponentId": 2,
           "opponentShort": "AVL",
           "opponentName": "Aston Villa",
@@ -7462,7 +7462,7 @@
         {
           "fixtureId": 236,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-06T12:30:00Z",
           "opponentId": 12,
           "opponentShort": "IPS",
           "opponentName": "Ipswich Town",
@@ -7478,7 +7478,7 @@
         {
           "fixtureId": 250,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T20:15:00Z",
           "opponentId": 15,
           "opponentShort": "MCI",
           "opponentName": "Man City",
@@ -7494,7 +7494,7 @@
         {
           "fixtureId": 254,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-22T20:00:00Z",
           "opponentId": 5,
           "opponentShort": "BHA",
           "opponentName": "Brighton",
@@ -7510,7 +7510,7 @@
         {
           "fixtureId": 270,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-27T17:30:00Z",
           "opponentId": 14,
           "opponentShort": "LIV",
           "opponentName": "Liverpool",
@@ -8109,7 +8109,7 @@
         {
           "fixtureId": 245,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T19:30:00Z",
           "opponentId": 10,
           "opponentShort": "FUL",
           "opponentName": "Fulham",
@@ -8125,7 +8125,7 @@
         {
           "fixtureId": 259,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-21T16:30:00Z",
           "opponentId": 16,
           "opponentShort": "MUN",
           "opponentName": "Man Utd",
@@ -8724,7 +8724,7 @@
         {
           "fixtureId": 234,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-07T14:00:00Z",
           "opponentId": 17,
           "opponentShort": "NEW",
           "opponentName": "Newcastle",
@@ -8740,7 +8740,7 @@
         {
           "fixtureId": 244,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T19:30:00Z",
           "opponentId": 13,
           "opponentShort": "LEE",
           "opponentName": "Leeds United",
@@ -9371,7 +9371,7 @@
         {
           "fixtureId": 242,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T19:30:00Z",
           "opponentId": 14,
           "opponentShort": "LIV",
           "opponentName": "Liverpool",
@@ -10002,7 +10002,7 @@
         {
           "fixtureId": 246,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-09T19:30:00Z",
           "opponentId": 11,
           "opponentShort": "HUL",
           "opponentName": "Hull City",
@@ -10617,7 +10617,7 @@
         {
           "fixtureId": 235,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-07T14:00:00Z",
           "opponentId": 15,
           "opponentShort": "MCI",
           "opponentName": "Man City",
@@ -10633,7 +10633,7 @@
         {
           "fixtureId": 245,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-10T19:30:00Z",
           "opponentId": 18,
           "opponentShort": "NFO",
           "opponentName": "Nott'm Forest",
@@ -10649,7 +10649,7 @@
         {
           "fixtureId": 251,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-20T12:30:00Z",
           "opponentId": 1,
           "opponentShort": "ARS",
           "opponentName": "Arsenal",
@@ -10665,7 +10665,7 @@
         {
           "fixtureId": 265,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-26T20:00:00Z",
           "opponentId": 13,
           "opponentShort": "LEE",
           "opponentName": "Leeds United",
@@ -11264,7 +11264,7 @@
         {
           "fixtureId": 243,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-09T19:30:00Z",
           "opponentId": 4,
           "opponentShort": "BRE",
           "opponentName": "Brentford",
@@ -11879,7 +11879,7 @@
         {
           "fixtureId": 236,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-06T12:30:00Z",
           "opponentId": 19,
           "opponentShort": "TOT",
           "opponentName": "Tottenham",
@@ -11895,7 +11895,7 @@
         {
           "fixtureId": 247,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-11T20:00:00Z",
           "opponentId": 1,
           "opponentShort": "ARS",
           "opponentName": "Arsenal",
@@ -12510,7 +12510,7 @@
         {
           "fixtureId": 238,
           "event": 24,
-          "kickoffTime": "2027-02-06T15:00:00Z",
+          "kickoffTime": "2027-02-06T17:30:00Z",
           "opponentId": 6,
           "opponentShort": "CHE",
           "opponentName": "Chelsea",
@@ -12526,7 +12526,7 @@
         {
           "fixtureId": 248,
           "event": 25,
-          "kickoffTime": "2027-02-10T20:00:00Z",
+          "kickoffTime": "2027-02-09T20:15:00Z",
           "opponentId": 5,
           "opponentShort": "BHA",
           "opponentName": "Brighton",
@@ -12542,7 +12542,7 @@
         {
           "fixtureId": 259,
           "event": 26,
-          "kickoffTime": "2027-02-20T15:00:00Z",
+          "kickoffTime": "2027-02-21T16:30:00Z",
           "opponentId": 18,
           "opponentShort": "NFO",
           "opponentName": "Nott'm Forest",
@@ -12558,7 +12558,7 @@
         {
           "fixtureId": 268,
           "event": 27,
-          "kickoffTime": "2027-02-27T15:00:00Z",
+          "kickoffTime": "2027-02-28T16:30:00Z",
           "opponentId": 1,
           "opponentShort": "ARS",
           "opponentName": "Arsenal",
